@@ -135,6 +135,7 @@ main li{font-size:17px}
 .step p{font-size:16px;color:var(--gray)}
 .areas{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
 .areas a{background:#fff;padding:14px 16px;color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.neigh-h{margin:28px 0 8px;font-size:20px}
 .areas a:hover{color:var(--rose);background:var(--soft)}
 .boxgrid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
 .sign{background:#fff;padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
